@@ -1,6 +1,7 @@
 # Presentación en Gamma
 
 - **Enlace público de Gamma:**
+https://gamma.app/docs/Rol-del-preceptor-y-prevencion-del-ciberacoso-si5wscn401avn1e
 
 ## Estructura obligatoria (5 láminas)
 1. Portada (tema, nombre, carrera)
